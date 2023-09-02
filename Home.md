@@ -11,6 +11,6 @@ MeMaS is a Memory Store designed and built specifically for AI Chatbots/Agents, 
 
 Just a developer organization, created to host all the MeMaS related repos. And in case some people get confused, we are not a company/startup.
 
-> Is the plural of corpus corpora or corpuses?
+> What is the plural of corpus, corpora or corpuses?
 
 Grammatically, corpora. But with MeMaS, **corpuses**. Corpora just doesn't sound natural, and becomes really distracting to keep right when communicating :p 
