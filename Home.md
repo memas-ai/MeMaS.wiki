@@ -1,5 +1,6 @@
 # Table of Contents:
 - [Roadmap](https://github.com/memas-ai/MeMaS/wiki/Version-1.0-Roadmap)
+- [Intro to MeMaS Concepts](https://github.com/memas-ai/MeMaS/wiki/MeMaS-Concepts:-Corpuses,-Namespaces,-CP-DP-Split,-and-Access-Control)
 
 
 # FAQ
